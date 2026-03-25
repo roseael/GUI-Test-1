@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cine-Search Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="app-container" data-loading="false">
+        <div class="header-area">
+            <h1>CINE<span>SEARCH</span></h1>
+            <input type="text" id="search-input" placeholder="Search movies...">
+            <div id="loader">Searching the Pride Lands...</div>
+        </div>
+
+        <ul id="results-list"></ul>
+
+        <section id="movie-details" class="hidden">
+            <button id="close-details">Close</button>
+            <div id="details-content"></div>
+        </section>
+    </main>
+
+    <template id="movie-card-template">
+        <li class="movie-card">
+            <h3 class="title"></h3>
+            <p class="release-date"></p>
+        </li>
+    </template>
+
+    <script src="app.js"></script>
+</body>
+</html>
